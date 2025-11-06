@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Personal</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f6fa;
+            color: #2f3640;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #273c75;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #dcdde1;
+        }
+
+        nav {
+            background-color: #192a56;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover {
+            background-color: #718093;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #273c75;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        .content {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background: #dcdde1;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* Estilos del Botón */
+        .boton-secundario {
+            display: inline-block;
+            background-color: #44bd32;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 30px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .boton-secundario:hover {
+            background-color: #4cd137;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #273c75;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #fbc531;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2em; }
+            section { padding: 40px 10px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mi Portafolio Personal</h1>
+        <p>Bienvenido a mi espacio digital donde comparto mis metas, habilidades y proyectos</p>
+        <!-- 🔹 Botón para ir a otra página -->
+        <a href="index1.html" class="boton-secundario">Ir a otra página</a>
+    </header>
+
+    <nav>
+        <a href="#vida">Proyectos de Vida</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#metas">Metas</a>
+        <a href="#proyectos">Proyectos</a>
+    </nav>
+
+    <section id="vida">
+        <h2>Proyectos de Vida</h2>
+        <div class="content">
+            <p>Mi propósito es crecer personal y profesionalmente, impactando positivamente a las personas a través de la tecnología y la educación. A largo plazo, busco desarrollar proyectos que contribuyan al bienestar social y al aprendizaje continuo.</p>
+            <ul>
+                <li>Fundar una startup tecnológica enfocada en educación.</li>
+                <li>Continuar mis estudios y certificaciones en desarrollo web y liderazgo.</li>
+                <li>Viajar y conocer diversas culturas para enriquecer mi visión del mundo.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="habilidades">
+        <h2>Habilidades</h2>
+        <div class="content">
+            <ul>
+                <li>Desarrollo Web (HTML, CSS, JavaScript, React)</li>
+                <li>Diseño UI/UX y prototipado con Figma</li>
+                <li>Gestión de proyectos con metodologías ágiles (Scrum, Kanban)</li>
+                <li>Comunicación efectiva y liderazgo de equipos</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="metas">
+        <h2>Metas</h2>
+        <div class="content">
+            <ul>
+                <li>Desarrollar una aplicación web completa para gestión de tareas.</li>
+                <li>Dominar frameworks modernos de JavaScript como Next.js o Vue.</li>
+                <li>Trabajar en una empresa internacional de tecnología.</li>
+                <li>Publicar un blog técnico sobre desarrollo web y productividad.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="proyectos">
+        <h2>Proyectos</h2>
+        <div class="content">
+            <ul>
+                <li><strong>Mi Portafolio Web:</strong> Sitio web personal desarrollado con HTML y CSS (este mismo).</li>
+                <li><strong>Gestor de Tareas:</strong> Aplicación en JavaScript para organizar tareas diarias.</li>
+                <li><strong>Blog de Tecnología:</strong> Espacio para compartir artículos sobre desarrollo web y tendencias digitales.</li>
+                <li><strong>App Educativa:</strong> Proyecto enfocado en enseñar programación de manera interactiva.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Mi Portafolio Personal | Diseñado por Pastrana Aguilar Alberto Elian</p>
+        <p>Contacto: <a href="elianpastrana98"@gmail.com">elianpastrana98@.com</a></p>
+    </footer>
+</body>
+</html>
